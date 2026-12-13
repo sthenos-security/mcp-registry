@@ -3,12 +3,8 @@
   "_meta": {
     "io.modelcontextprotocol.registry/publisher-provided": {
       "com.sthenosec/install": {
-        "args": [
-          "vibe",
-          "mcp",
-          "serve"
-        ],
-        "command": "reachctl",
+        "args": [],
+        "command": "reachable-mcp",
         "distribution": "signed-installer",
         "instructions": "https://sthenosec.com/download",
         "transport": "stdio"
@@ -20,6 +16,6 @@
   "description": "Reachability-verified AppSec and AI supply-chain scanning with autonomous remediation, run locally.",
   "name": "com.sthenosec/reachable",
   "title": "REACHABLE",
-  "version": "1.0.0-beta.290",
+  "version": "1.0.0-rc.2",
   "websiteUrl": "https://sthenosec.com"
 }
