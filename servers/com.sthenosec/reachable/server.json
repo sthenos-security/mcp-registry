@@ -16,6 +16,6 @@
   "description": "Reachability-verified AppSec and AI supply-chain scanning with autonomous remediation, run locally.",
   "name": "com.sthenosec/reachable",
   "title": "REACHABLE",
-  "version": "1.0.0-rc.8",
+  "version": "1.0.0-rc.9",
   "websiteUrl": "https://sthenosec.com"
 }
